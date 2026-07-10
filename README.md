@@ -9,7 +9,7 @@ I'm an MS graduate in Computational Analysis and Public Policy from the **Univer
 - [**Multi-Agent Clinical KG Extraction**](https://github.com/hangoeun16/Clinical_KG_OS_LLM) *(Schmidt AI in Science Hackathon, 1st Place)*
   *Built a KB-free multi-agent LLM pipeline that extracts structured clinical knowledge graphs from doctor-patient transcripts using prompt-encoded medical ontology and parallel-voting aggregation; achieved 0.78 composite score in zero-shot setting with open-source models only*
 - [**KinGraph**](https://github.com/hangoeun16/kgraph-chatbot)
-  *Graph-based RAG chatbot that extracts entities and relationships from natural language dialogue in real time, constructing and visualizing family trees from unstructured conversation. Built with LangChain, NetworkX, ChromaDB/FAISS, and Streamlit*
+  *A knowledge-graph chatbot for narrative AI that extracts characters, relationships, and attributes from natural language dialogue in real time, maintaining a time-aware family graph so roleplay conversations stay consistent even when the story jumps between time periods. Built with FastAPI, Neo4j, Pydantic v2, and Docker Compose*
 - [**Gunmandu (군만두파티)**](https://github.com/hangoeun16/gunmanduparty)
   *Korean web novel reader simulator using retrieval-augmented persona generation with BGE-M3 embeddings; clusters 800+ reader comments into reader archetypes via unsupervised clustering. 2nd place, Writing with AI course project*
 - [**FFIEC Bank Fragility Pipeline**](https://github.com/hangoeun16/p08_jiang_et_al_2024)
