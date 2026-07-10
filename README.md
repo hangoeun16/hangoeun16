@@ -1,4 +1,4 @@
-# Hi, I'm Summer! 👋
+# Hi, I'm Summer! 
  
 I'm an MS graduate in Computational Analysis and Public Policy from the **University of Chicago**, with a BA in Mathematics from **Grinnell College**. I build LLM-powered systems — knowledge graphs, multi-agent pipelines, and RAG architectures.
  
