@@ -11,9 +11,6 @@ I'm an AI Development Engineer at American Technology Initiative, with an M.S. i
 - [**Clinical Graph-JEPA**](https://arxiv.org/abs/2608.22583) *(Co-author, Chicago Booth 2026 Workshop on World Models — Accepted)*  
   Co-authored a paper on a JEPA model that refines clinical knowledge graphs from MIMIC-IV, where entity-grounded note injection improved leave-one-out MRR from 0.364 to 0.477 (+31%). Led downstream evaluation design, prototyped a RAGAS LLM-as-a-judge harness with a binary hallucination check, and audited 16 candidate metrics from six papers, excluding three that lacked evidence of measuring graph correctness.
 
-- **Correct at First: Within-Response Name Inconsistency in Long-Form Human–AI Storytelling** *(Independent Research, Under Review — LaTeCH-CLfL at EACL 2027)*  
-  Investigated entity consistency across ~2 million characters of bilingual storytelling. Designed an exact permutation test for within-response name drift, finding the established spelling first in 93 of 100 mixed-spelling responses against an expectation of 62.48, while all 759 English mentions remained error-free. [Related Blog Post](https://hangoeun16.github.io/blog/2026/henry-henzy/)
-
 - [**Independent LLM Behavior Research**](https://hangoeun16.github.io/blog/)  
   Investigating numerical repetition, entity drift, linguistic consistency, and temporal reasoning across 1,400+ Korean-language storytelling conversations. Recent work includes [numerical convergence](https://hangoeun16.github.io/blog/2026/the-curious-case-of-827/), [local numerical dependence](https://hangoeun16.github.io/blog/2026/numbers-have-neighbours/), and multilingual script intrusion across [38,542 responses](https://hangoeun16.github.io/blog/2026/after-the-screenshots/) and [4,061 conversation titles](https://hangoeun16.github.io/blog/2026/after-the-screenshots-part-ii/). Currently developing a Korean–Chinese–Japanese language-mixing benchmark.
 
